@@ -11,4 +11,4 @@
 
 - - - - -
 
-+ **Faculty Advisor** <br> [Luc Nelson](mailto:nels1912@umn.edu)
++ **[[Faculty Advisor]]** <br> [Luc Nelson](mailto:nels1912@umn.edu)
