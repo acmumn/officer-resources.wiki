@@ -1,5 +1,3 @@
-## President
+## Duties
 
-### Duties
-
-### Advice
+## Advice
