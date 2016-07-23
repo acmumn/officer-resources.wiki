@@ -10,3 +10,10 @@
 + [[Community Ambassador]]
 + [[Webmaster]]
 + [[Systems Administrator]]
+
+### ACM-Hosted Events
+
++ [[MinneHack]]
++ [[Software Design Competition]]
++ [[ThinkTalks]]
++ [[Keller LAN Party]]
