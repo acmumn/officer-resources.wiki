@@ -1,3 +1,15 @@
 ## Duties
 
++ Respond to all student inquiries about club membership
++ Register for and host ACM outreach events (Welcome Week, Paint the Bridge, etc.)
++ Maintain membership list, provide operator with list for door access
++ Mediate between officers and members
++ Publish ACM mailing list
+
 ## Advice
+
+**Add ACM as a recipient on your first email response to student inquiries**, so that other officers know that the student has been replied to. In the same vein, **reply in a timely manner!** Imagine that you're a student wanting to join ACM; you send in a prospective email about membership, but you don't get a reply for weeks! Wouldn't strike *me* as a club I wanted to join.
+
+If you're unsure about what to put in your replies to students, or if you're not sure exactly how to write it, take a look at some of the sample emails in the resources repository.
+
+*TODO: Add more stuff later*
