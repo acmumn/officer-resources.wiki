@@ -7,6 +7,6 @@
 + [[Treasurer]]
 + [[Secretary]]
 + [[Membership]]
-+ [[Systems Administrator]]
-+ [[Webmaster]]
 + [[Community Ambassador]]
++ [[Webmaster]]
++ [[Systems Administrator]]
