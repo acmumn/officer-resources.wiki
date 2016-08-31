@@ -1,1 +1,1 @@
-Got questions? Not enough information? Email us at [acm@cs.umn.edu](mailto:acm@cs.umn.edu)
+Got questions? Not enough information? Email us at [acm@umn.edu](mailto:acm@umn.edu)
