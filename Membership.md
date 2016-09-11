@@ -33,10 +33,22 @@ Scanning UCards will only give you their complete first and last name informatio
 + If they don't show up in the directory at all, try using your UMN Gmail. Start typing their name into the `To:` field and see if they show up.
 + If you do all of that and you still can't narrow it down to just one person, don't worry too much about. Just add every person that's still left to the mailing list. Worst comes to worst, if they're not the person that swiped, they can just click the 'unsubscribe' button in the mailing list.
 
+Other than the signups, you might also want some other things to entice people to your table. Free candy is always a good option. We also passed out stickers. I'm not personally a fan of fliers (I never really paid attention to them as a freshman, even when I got them), but it's not a bad idea to have them. *Some* people might look at them.
+
 ## Promotional materials
 
 There are a few printable things in the Membership Drive folder; posters, fliers, that kind of thing. The SVGs are meant to be opened and edited with [Inkscape](https://inkscape.org/). Making them with Inkscape means we can scale them to whatever size we want and not lose any visual clarity. Additionally, you'll need to install the [Droid](https://fonts.google.com/specimen/Droid+Sans) fonts for the posters to render correctly.
 
-## Specific events
+## Specific event advice
+
+### Welcome Week CSE Student Group Fair
+
+The one that's held in the Lind Courtyard. Entirely Science and Engineering clubs, presenting to freshman. It's around three hours in length, and it's usually still pretty hot and sunny when it happens.
+
++ Tables aren't set up for you; you'll have to carry them out of Lind and into the courtyard yourself. They're pretty heavy, too. Either bring your own, lighter, plastic table, or be prepared to carry it. It's not that long of a distance, so it's not too bad.
++ Make sure to bring plenty of water. You'll be outside and in the sun, and you don't want to lose your voice. You'll also be pretty thirsty.
++ **Bring sunscreen and bug spray**.
+  * One thing I thought might be an interesting idea was to offer free sunscreen for the freshmen. Since it's all Science and Engineering students, most of them probably wouldn't have thought about it, and it also gives you time to talk to them, since it takes time to put on sunscreen. Just a thought.
++ **Make sure that everything that you bring won't fall over in the wind.** Whatever you bring, make sure it's sufficiently weighted down.
 
 *TODO: Add more stuff later*
