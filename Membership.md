@@ -30,6 +30,7 @@ Scanning UCards will only give you their complete first and last name informatio
   * Science and Engineering enrollment is also more likely to be the person you're looking for.
 + Check what campus they're on.
   * For obvious reasons, the majority of registrants are Twin Cities, with a few from Duluth. Other campuses should be a little more suspect.
++ If they don't show up in the directory at all, try using your UMN Gmail. Start typing their name into the `To:` field and see if they show up.
 + If you do all of that and you still can't narrow it down to just one person, don't worry too much about. Just add every person that's still left to the mailing list. Worst comes to worst, if they're not the person that swiped, they can just click the 'unsubscribe' button in the mailing list.
 
 ## Promotional materials
