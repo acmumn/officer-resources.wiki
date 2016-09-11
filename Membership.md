@@ -35,6 +35,8 @@ Scanning UCards will only give you their complete first and last name informatio
 
 Other than the signups, you might also want some other things to entice people to your table. Free candy is always a good option. We also passed out stickers. I'm not personally a fan of fliers (I never really paid attention to them as a freshman, even when I got them), but it's not a bad idea to have them. *Some* people might look at them.
 
+Also, **stand in front of the table**. Something about being behind the table makes you seem more distant. You want to seem friendly and approachable, and hopefully that will reflect back on the club. It also makes it less awkward to call out to people wandering around the table. **Don't just wait for people to stop at your table. Try to pull in anyone you can.**
+
 ## Promotional materials
 
 There are a few printable things in the Membership Drive folder; posters, fliers, that kind of thing. The SVGs are meant to be opened and edited with [Inkscape](https://inkscape.org/). Making them with Inkscape means we can scale them to whatever size we want and not lose any visual clarity. Additionally, you'll need to install the [Droid](https://fonts.google.com/specimen/Droid+Sans) fonts for the posters to render correctly.
@@ -50,5 +52,18 @@ The one that's held in the Lind Courtyard. Entirely Science and Engineering club
 + **Bring sunscreen and bug spray**.
   * One thing I thought might be an interesting idea was to offer free sunscreen for the freshmen. Since it's all Science and Engineering students, most of them probably wouldn't have thought about it, and it also gives you time to talk to them, since it takes time to put on sunscreen. Just a thought.
 + **Make sure that everything that you bring won't fall over in the wind.** Whatever you bring, make sure it's sufficiently weighted down.
++ Set up near the edge of the grassy area. In my experience, people will mostly mill about the edge of the grass and sidewalks, only going into the middle of the grassy area later. Make sure they see you first. This means **check in as early as you can**.
+
+### Explore-U
+
+Held in Mariucci Arena, indoors. Also around three hours in length, and also freshmen. However, this time it'll be freshmen of pretty much any major.
+
++ Tables are already set up for you, so no problems there.
++ **Only four people can be at the table at a time**. I doubt you'll have people chomping at the bit to come table for ACM, but you never know.
++ On the day of the event, **check in early**. In 2016, check-in opened at 11:00AM and didn't start until 1:30PM, and there was still a line of 30-40 groups at 11.
++ Set up near the stairs of the East or West entrances, if you can. Ideally, you should be the first thing someone would see when they walk up the stairs and into the tabling area.
++ Because it's not just Science and Engineering, be prepared to talk to people outside your area of expertise.
+  * In particular, **don't wait for people to stop at your table**. **Call out** to people walking around and ask them if they're interested. Even if they say they're not interested, or that their major is too different from ACM, convince them. Computer science and programming are incredibly general skills that can fit into any career and discipline.
+  * Knowing a little bit of programming can make for a really big difference in pay in a *lot* of careers.
 
 *TODO: Add more stuff later*
