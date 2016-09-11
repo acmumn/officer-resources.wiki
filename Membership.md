@@ -59,6 +59,7 @@ The one that's held in the Lind Courtyard. Entirely Science and Engineering club
 Held in Mariucci Arena, indoors. Also around three hours in length, and also freshmen. However, this time it'll be freshmen of pretty much any major.
 
 + Tables are already set up for you, so no problems there.
++ Again, bring plenty of water.
 + **Only four people can be at the table at a time**. I doubt you'll have people chomping at the bit to come table for ACM, but you never know.
 + On the day of the event, **check in early**. In 2016, check-in opened at 11:00AM and didn't start until 1:30PM, and there was still a line of 30-40 groups at 11.
 + Set up near the stairs of the East or West entrances, if you can. Ideally, you should be the first thing someone would see when they walk up the stairs and into the tabling area.
