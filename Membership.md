@@ -8,9 +8,13 @@
 
 ## Advice
 
+### Emailing
+
 **Add ACM as a recipient on your first email response to student inquiries**, so that other officers know that the student has been replied to. In the same vein, **reply in a timely manner!** Imagine that you're a student wanting to join ACM; you send in a prospective email about membership, but you don't get a reply for weeks! Wouldn't strike *me* as a club I wanted to join.
 
 If you're unsure about what to put in your replies to students, or if you're not sure exactly how to write it, take a look at some of the [sample emails](https://github.com/acmumn/officer-resources/tree/master/membership/sample-emails) in the resources repository.
+
+### Events and signup
 
 When going to promotional events like Explore-U, we made sure to bring a signup for our mailing list. Specifically, we brought a card reader for people to swipe their UCards through. **Make sure to bring a paper signup as backup**. Some people's UCards didn't have the necessary information for us to be able to derive their email address. Other people will forget their cards. But for the majority of people, it ended up being extremely useful, and way faster than having them sign up manually. It also makes it seem like we know our tech, which is always important for a tech club. So the benefits outweigh the extra pain building the list of emails later.
 
