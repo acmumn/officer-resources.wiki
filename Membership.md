@@ -18,6 +18,8 @@ If you're unsure about what to put in your replies to students, or if you're not
 
 When going to promotional events like Explore-U, we made sure to bring a signup for our mailing list. Specifically, we brought a card reader for people to swipe their UCards through. **Make sure to bring a paper signup as backup**. Some people's UCards didn't have the necessary information for us to be able to derive their email address. Other people will forget their cards. But for the majority of people, it ended up being extremely useful, and way faster than having them sign up manually. It also makes it seem like we know our tech, which is always important for a tech club. So the benefits outweigh the extra pain building the list of emails later.
 
+**For figuring out email address, the swipe MUST give you their full name.**
+
 Scanning UCards will only give you their complete first and last name information (and middle initial). In order to figure out their email address, use the [UMN directory](http://myaccount.umn.edu/lookup/) to look people up. Most people you look up will show up by themselves, but a few people have common/ambiguous names. In my experience, about 10% of swipes will either have ambiguous names, or not show up at all in the directory. Some tips for resolving these issues:
 
 + UCard swipes give you the **exact** name, so if multiple people show up in the directory, only the ones with *exactly* the same name are relevant.
