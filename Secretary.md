@@ -5,5 +5,8 @@ Take Meeting Minutes
 
 Remind the President of the things you remembered
 
+Update the SUA Officer Listing:
+[SUA ACM Page (sign in with your x500)](https://gopherlink.umn.edu/organization/1120)
+
 ## Advice
 You are the secret power behind the throne, do not let the others know of your ambitions.
