@@ -1,3 +1,39 @@
 ## Duties
 
+Taking care of snack store in ACM
+
+Budgeting
+
+Buying new supplies for ACM
+
 ## Advice
+
+### Snack Duties:
+
+**Buying food to restock the snack store**
+
+This should be done once a week if you want to avoid taking overwhelming shopping trips. You'll need the ACM card and the club's Sam's card. Some basic tips:
+1. Make a list of what you're getting and leave rooms for suggestions from other ACM members. That and don't be afraid to add something new to the snack store once and a while, especially if it's healthy!
+
+2. Bring someone with you because Sam's Club is boring when you're by yourself. There's lots of groceries to get and you can bribe someone with the promise of free samples at the store.
+
+3. Make sure there are ACM members who are in the room when you get back. You'll park in that street between Keller and the parking garage by it while the other members bring carts down to load the food on to.
+
+4. Unload as much of the snacks into the store as you can. The rest can go into the cupboard to the left of the snack store. As a last resort, you can store some things in the server room. 
+
+5. Either while buying the groceries or after you've put them in the room you should make sure you know the quantities of each item. You'll need this when you set the prices in ACM.
+
+6. The snacks spreadsheet is in the ACM folder under the treasurer's stuff. Double check/update each price and quantity there, then update the website and the paper on the fridge.
+
+7. The receipt from your trip goes into the accordion thingy in the treasurer's drawer in the server room.
+
+**Keep the snack store in stock**
+
+Sometimes other members will keep an eye on how stocked the store is, but just make sure you aren't letting the shelves sit empty.
+
+### Buying new supplies for ACM
+When you need to purchase things like printer toner or markers, you should go through the department. If you go to your treasurer folder inside ACM's folder there will be a file called "Shopping list." 
+
+If the item you need is in there, then there should also be a link by it that a past treasurer may have used to purchase this item. You take this link and send it to Phil Croteau. You nicely email him and request whatever supplies you need, then add that link and tell him that if he doesn't already have a place to get said supplies, this is where you think he should get them. Note that you don't actually have to use whatever link is listed in the document if you have a better one.
+
+Now, if the link/supply isn't in the document, you'll just have to find your own and update the document. When you get the receipt email from Phil, make sure to forward it to ACM's email.  
