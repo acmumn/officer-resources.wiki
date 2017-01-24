@@ -27,6 +27,10 @@ This should be done once a week if you want to avoid taking overwhelming shoppin
 
 7. The receipt from your trip goes into the accordion thingy in the treasurer's drawer in the server room.
 
+**Updating the website**
+
+This is one of the most important details of the snack store. If the website is not updated, then people won't pay and Abner will be quite angry. The main website is at z.umn.edu/snacks. The url we use for updating items and prices are at http://snails-acm.herokuapp.com/snacks. At the bottom of this page is a link that will let you add a new snack item.
+
 **Keep the snack store in stock**
 
 Sometimes other members will keep an eye on how stocked the store is, but just make sure you aren't letting the shelves sit empty.
