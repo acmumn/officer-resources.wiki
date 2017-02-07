@@ -13,3 +13,4 @@ Promoting via screens in Coffman Memorial Union: https://sua.umn.edu/groups/outr
 
 Promoting via screens in Keller Hall: You can  your advertisements to rapa0020@umn.edu, the Communications Coordinator for the CS Department, and he will post them on the Keller Hall Display. Send as a PDF at a ratio of 16:9 with resolution of 1920x1080. Create a document that is 34.14 inches x 19.2 inches.
 
+Printing simple glossy posters can be done by emailing designs to operator@cs.umn.edu.
