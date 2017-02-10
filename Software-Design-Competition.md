@@ -6,7 +6,7 @@ Keller Atrium and other special rooms: ocmevent@umn.edu
 
 CS Computer s: https://wwws.cs.umn.edu/forms/index.cgi?form_id=244
 
-Coffman Memorial Union, the St. Paul Student Center, and Outdoor s: http://sua.umn.edu/reservations/
+Coffman Memorial Union, the St. Paul Student Center, and Outdoor spaces: http://sua.umn.edu/reservations/
 
 Permits: http://sua.umn.edu/reservations/policies/
 
