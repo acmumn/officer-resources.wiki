@@ -1,12 +1,12 @@
-# Room Reservations
+###  Room Reservations
 
-Regular classrooms and OIT labs: https://astra-prd.oit.umn.edu/AstraProd/Events/EventReqIntroForm.aspx?ReturnURL=%2FAstraProd%2FPortal%2FUserPortal.aspx,/AstraProd/Portal/UserPortal.aspx
+Regular classrooms and OIT s: https://astra-prd.oit.umn.edu/AstraProd/Events/EventReqIntroForm.aspx?ReturnURL=%2FAstraProd%2FPortal%2FUserPortal.aspx,/AstraProd/Portal/UserPortal.aspx
 
 Keller Atrium and other special rooms: ocmevent@umn.edu
 
-CS Computer Labs: https://wwws.cs.umn.edu/forms/index.cgi?form_id=244
+CS Computer s: https://wwws.cs.umn.edu/forms/index.cgi?form_id=244
 
-Coffman Memorial Union, the St. Paul Student Center, and Outdoor Spaces: http://sua.umn.edu/reservations/
+Coffman Memorial Union, the St. Paul Student Center, and Outdoor s: http://sua.umn.edu/reservations/
 
 Permits: http://sua.umn.edu/reservations/policies/
 
