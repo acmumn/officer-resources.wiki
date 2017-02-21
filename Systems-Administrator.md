@@ -11,6 +11,23 @@ Help with network design and setup for SDC, MinneHack and LAN Parties
 Does not include:  
 The website - we have a webmaster for this  
 Graphics - Not your job  
+
+## Door Access
+Send an email to operator@cs.umn.edu and CC acm@umn.edu with the updated members.txt and a message of the following format.
+
+Hi Operator,
+
+I have added more people to the door list for 2-204.
+
+Thanks,
+     System Admin
+
+
+## SDC
+
+## MinneHack
+
+## LAN Parties
   
 ## Advice
 We are given a subnet within the U of M's network and effectively allowed to do anything we want.  
