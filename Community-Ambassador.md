@@ -30,3 +30,8 @@ http://sua.umn.edu/reservations/
 
 ##Permits
 http://sua.umn.edu/reservations/policies/
+
+##Sponsorship
+One of the most important jobs of the Community Ambassador is to obtain and communicate with sponsors for ACM's events.
+
+##Think Talks
