@@ -3,7 +3,7 @@ Remember Important Things
 
 Take Meeting Minutes
 
-Remind the President of the things you remembered
+Remind the President of important dates
 
 Update the SUA Officer Listing:
 * [SUA ACM Page](https://gopherlink.umn.edu/organization/1120) (sign in with your x500)
