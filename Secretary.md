@@ -11,5 +11,10 @@ Update the SUA Officer Listing:
 * Go to Roster
 * Invite People for new officers
 
+Events:
+* Collect registration numbers for each event
+* Create feedback survey for participants
+* Collect data from said survey
+
 ## Advice
 You are the secret power behind the throne, do not let the others know of your ambitions.
