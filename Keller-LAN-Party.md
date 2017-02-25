@@ -1,1 +1,1 @@
-Reserve the room through OCM until 8pm
+Event goes from 6pm-2am.  Weiner roast and prep from 4-6.  Reserve the room through OCM 6-8pm, otherwise they charge you so many dollars ($300ish) if you go past 8pm.
