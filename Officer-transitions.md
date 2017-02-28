@@ -5,7 +5,7 @@ Add new officers to Gopher Link.  Incoming VPs and Community Ambassadors should 
 Add new officers to the acm officer email list Google Group ACM UMN Student Chapter.  The group email is acm@umn.edu.  acmumn@gmail.com should always be an owner of this group
 
 ##Google Drive
-Add new officers to the Google Drive folder "ACM Files" with permission to edit. acmumn@gmail.com should always be an owner of this folder
+Add new officers to the Google Drive folder "ACM Files" with permission to edit. acmumn@gmail.com should always be an owner of this folder.  Someone will have to log in to acmumn@gmail.com to add access to this folder.
 
 ##brass-class Slack channel
 Add new officers to the "brass-class"
