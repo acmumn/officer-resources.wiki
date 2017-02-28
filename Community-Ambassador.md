@@ -6,7 +6,7 @@ The community ambassador interacts with potential and current sponsors and promo
 Most promotional materials are designed using Inkscape. It's free and relatively easy to learn.
 
 ## Event and club promotion on campus
-Add the event to the SESB calendar by inviting umn.edu_gg7tvi7eaca0vmfluskkljb894@group.calendar.google.com to the event on Google Calendar
+Add the event to the ACM calendar (acmumn@gmail.com) and then add the event to the SESB calendar by inviting umn.edu_gg7tvi7eaca0vmfluskkljb894@group.calendar.google.com to the event
 
 Promoting via screens in Coffman Memorial Union: https://sua.umn.edu/groups/outreach/promotion/promotion-publicity/
 
