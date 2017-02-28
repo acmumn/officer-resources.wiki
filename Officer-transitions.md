@@ -1,4 +1,5 @@
-##SUA - Add officer to Gopher Link.  Incoming VPs and Community Ambassadors should be added as "Event Planning Coordinator" as well.  This will allow them to invite the SESB calendar to events.
+##SUA
+Add new officers to Gopher Link.  Incoming VPs and Community Ambassadors should be added as "Event Planning Coordinator" as well.  This will allow them to invite the SESB calendar to events.
 
 ##Gmail list
 Add new officers to the acm officer email list.  The group is acm@umn.edu, and can be managed by logging into acmumn@gmail.com
