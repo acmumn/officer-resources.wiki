@@ -10,6 +10,7 @@ Update the SUA Officer Listing:
 * Sign in with your x500
 * Go to Roster
 * Invite People for new officers
+* [[Officer Transitions]]
 
 Events:
 * Collect registration numbers for each event
