@@ -8,10 +8,10 @@ Add new officers to the acm officer email list Google Group ACM UMN Student Chap
 Add new officers to the Google Drive folder "ACM Files" with permission to edit. acmumn@gmail.com should always be an owner of this folder.  Someone will have to log in to acmumn@gmail.com to add access to this folder.
 
 ##brass-class Slack channel
-Add new officers to the "brass-class"
+Add new officers to the "brass-class" channel. https://acmumn.slack.com/messages/brass-class/
 
 ##acm website(hosted on github.com?)
 I'm not sure, someone figure this out.
 
 ##Git-Hub Organization
-Add new officers to this Git organization (acmumn)
+Add new officers to this Git organization (https://github.com/acmumn)
