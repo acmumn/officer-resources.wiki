@@ -10,7 +10,7 @@
 + **[[Community Ambassador]]** <br> [Alison Gould](mailto:wiber040@umn.edu)
 + **[[Webmaster]]** <br> [Kate Kuehl](mailto:kuehl088@umn.edu)
 + **[[Systems Administrator]]** <br> [Brian Green](mailto:gree1994@umn.edu)
-+ **[[Systems Administrator Jr.]]** <br> [Levi Mathwig] (mailto:mathw011@umn.edu)
++ **[[Systems Administrator Jr.]]** <br> [Levi Mathwig](mailto:mathw011@umn.edu)
 
 - - - - -
 
