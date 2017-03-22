@@ -1,6 +1,6 @@
-##[[Officer Wiki|Home]]
+## [[Officer Wiki|Home]]
 
-####2016-2017 Officers
+#### 2016-2017 Officers
 
 + **[[President]]** <br> [Kairi Lassard](mailto:lassa005@umn.edu)
 + **[[Vice President]]** <br> [Ari Bible](mailto:bible012@umn.edu)
