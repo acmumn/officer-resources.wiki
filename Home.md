@@ -1,6 +1,6 @@
-#ACM UMN Officer Resources Wiki
+# ACM UMN Officer Resources Wiki
 
-###Which position are you victim to?
+### Which position are you victim to?
 
 + [[President]]
 + [[Vice President]]
