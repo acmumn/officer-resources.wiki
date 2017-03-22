@@ -1,7 +1,6 @@
 ## Duties
 It's the job of the community ambassador to act as an intermediary between ACM UMN and the rest of the world.
-The community ambassador interacts with potential and current sponsors and promotes events.
-
+The community ambassador interacts with potential and current sponsors and promotes events. The Community Ambassador also handles emails sent to the ACM UMN email address from companies or organizations.
 ## Advice
 Most promotional materials are designed using Inkscape. It's free and relatively easy to learn.
 
@@ -16,7 +15,7 @@ Printing glossy posters can be done by emailing designs to operator@cs.umn.edu.
 
 Radio adverts for free for student groups?
 
-##Room reservations
+## Room reservations
 Regular classrooms and OIT labs:
 https://astra-prd.oit.umn.edu/AstraProd/Events/EventReqIntroForm.aspx?ReturnURL=%2FAstraProd%2FPortal%2FUserPortal.aspx,/AstraProd/Portal/UserPortal.aspx
 
@@ -29,13 +28,13 @@ https://wwws.cs.umn.edu/forms/index.cgi?form_id=244
 Coffman Memorial Union, the St. Paul Student Center, and Outdoor Spaces
 http://sua.umn.edu/reservations/
 
-##Permits
+## Permits
 http://sua.umn.edu/reservations/policies/
 
 SUA food permit: http://www.dehs.umn.edu/PDFs/foodpermit.pdf
 
-##Sponsorship
+## Sponsorship
 One of the most important jobs of the Community Ambassador is to obtain and communicate with sponsors for ACM's events. For each large event, a spreadsheet containing information about sponsor companies, sponsor contacts, and each's interest in the even should be upkept. In association with the President and Vice President, the Community Ambassador must network with sponsor contacts, communicate the purpose and benefits of the event, and track funds as they are committed. The Events folder in the ACM google drive should have documents from past years that will be helpful in giving new officers an idea of what they need to do.
 
-##Think Talks
+## Think Talks
 Think Talks allow representatives from companies to tell students about their products, their accomplishments, and their opportunities for students and graduates. ACM organizes space and advertises the talks, and companies cover the cost of food. It is important to get students to stay for the talk, not just grab pizza and leave.
