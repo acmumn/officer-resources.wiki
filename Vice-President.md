@@ -1,6 +1,6 @@
 ## Duties
 
-Handle ACM UMN Calendar. Keep track of administrative details like SSF funding, taxes, upcoming event requirements.
+Make sure that Community Ambassador and Membership Officers manage ACM UMN Calendar. Keep track of administrative details like SSF funding, taxes, upcoming event requirements.
 Train in new Officers.
 Organize MinneHack.
 The Vice President and the Treasurer should both be listed on the ACM UMN checking account.
