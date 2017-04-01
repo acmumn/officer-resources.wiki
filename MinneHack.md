@@ -1,0 +1,2 @@
+# What is MinneHack?
+MinneHack is ACM UMN's annual hackathon (software development competition.) Most hackathons take place over a 24 hour period and include a number of teams of up to four students. Previous iterations of MinneHack (originally branded UHack) have attracted over 300 students from colleges and universities across the country, making Minnehack the largest hackathon in the Twin Cities. Competitors consist of highly motivated software engineers, many of whom are eligible for recruiting.`
