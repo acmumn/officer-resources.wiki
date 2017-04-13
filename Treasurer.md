@@ -6,6 +6,8 @@ Budgeting
 
 Buying new supplies for ACM
 
+Keeping the ACM Room relatively Clean
+
 ## Advice
 
 ### Snack Duties:
