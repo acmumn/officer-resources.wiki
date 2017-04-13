@@ -1,7 +1,13 @@
 ## Duties
-Remember Important Things
+Maintaind ACM National Membership
+
+Manage the ACM UMN Calendar and Remember Important Things
 
 Take Meeting Minutes
+
+Maintain and organize the Google Drive and other data, documents, and files
+
+Keep the Snack Store stocked, and clean the room and fridge
 
 Remind the President of important dates
 
