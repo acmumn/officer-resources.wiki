@@ -7,7 +7,7 @@ Take Meeting Minutes
 
 Maintain and organize the Google Drive and other data, documents, and files
 
-Keep the Snack Store stocked, and clean the room and fridge
+Keep the Snack Store stocked, and clean the room, server closet, and fridge
 
 Remind the President of important dates
 
