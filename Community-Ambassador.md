@@ -1,6 +1,7 @@
 ## Duties
 It's the job of the community ambassador to act as an intermediary between ACM UMN and the rest of the world.
-The community ambassador interacts with potential and current sponsors and promotes events. The Community Ambassador also handles emails sent to the ACM UMN email address from companies or organizations.
+The community ambassador interacts with potential and current sponsors and promotes events. Be sure to keep in touch withthe treasurer and vice president when planning events. The Community Ambassador also handles emails sent to the ACM UMN email address from companies or organizations, so keep track of sponsor contacts in the ACM Google Drive. Keep the Job Board up to date (nothing should be there for more than a year).
+
 ## Advice
 Most promotional materials are designed using Inkscape. It's free and relatively easy to learn.
 
