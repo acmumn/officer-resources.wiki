@@ -1,5 +1,6 @@
 ## Duties
-Maintaind ACM National Membership
+
+Maintain ACM National Membership
 
 Manage the ACM UMN Calendar and Remember Important Things
 
