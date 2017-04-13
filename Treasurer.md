@@ -2,9 +2,11 @@
 
 Take care of the ACM Snack Store
 
-Create and maintain budgets for each semester, event, yearly SUA funding proposal, semesterly CS funding proposal, and individual SUA grants
+Create maintain, and submit department and SSF budgets for each semester, event, yearly SUA funding proposal, semesterly CS funding proposal, and individual SUA grants
 
 Maintain documents relative to expenses, income, and lost/damaged property
+
+Pay Taxes
 
 Manage purchases for events including food, prizes, swag, etc.
 
