@@ -1,4 +1,4 @@
-#Google Calendars
+# Google Calendars
 ACM UMN
 acmumn@gmail.com
 
@@ -14,7 +14,7 @@ sesb@umn.edu
 Academic Dates and Deadlines
 umn.edu_m7ffh9jq3imu45699jis2inhps@group.calendar.google.com
 
-#Important dates and deadlines (mostly approximate)
+# Important dates and deadlines (mostly approximate)
 ~September 1st
 [[Welcome Week CSE Student Org Fair]]
 
