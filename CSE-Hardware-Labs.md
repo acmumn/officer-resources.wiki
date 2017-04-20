@@ -1,0 +1,1 @@
+The Exceed Lab in Keller Hall and the Anderson Lab have nifty stuff.  Check the Exceed website or stop by in person to get access.
