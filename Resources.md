@@ -11,8 +11,13 @@ Gopherlink is how the university manages student groups.  Gopherlink has many of
 https://gopherlink.umn.edu/
 
 ### Slack
-It's how many student groups communicate.  We recommend that student groups each create their own slack team for communicating.  Having officers enable Slack notifications helps speed up communication and group progress.  You can use the USTEM slack team to collaborate with other student groups targeted toward underrepresented genders.
+It's how we communicate.  Having officers enable Slack notifications helps speed up communication and group progress.  
+acmumn.slack.com
+
+You can use the USTEM slack team to collaborate with student groups targeted toward underrepresented genders.
 https://ustem.slack.com/
+
+Hopefully a similar slack will exist soon for all CSE Student groups.  If not, bug SESB about it.
 
 ### Conflict Resolution Center
 They can help you with conflict resolution, de-escalation training, etc.
