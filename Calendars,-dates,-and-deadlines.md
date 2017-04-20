@@ -24,6 +24,14 @@ First day of School!
 ~September 13th
 Minneapolis Activities Fair
 
+~October 7th
+Applications available for students interested in serving on the Student Services
+Fee Committee(s) (SSFC).  
+
+~October 30th - December 15th
+Mandatory informational meetings for all Student Group SSF applicants 
+(see www.studentservicesfees.umn.edu for dates and sign-ups)
+
 ~October 29th (Last Saturday in October)
 Software Design Competition ([[SDC]])
 
@@ -36,8 +44,14 @@ First day of finals
 ~January 17th (Tuesday after MLK day?)
 First day of Spring semester
 
+~January 22nd
+Student Group SSF applications (including written request and budget worksheets) due to Fee Committee advisor by 4:30 p.m.
+
 ~January 28th (Last weekend in January, or first week in February)
 [[Minnehack]]!
+
+~January 29th-30th
+Student Group presentations to the SSFC
 
 ~February 8th
 Spring [[CSCI Town Hall]]
