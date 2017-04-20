@@ -23,6 +23,7 @@ First day of School!
 
 ~September 13th
 Minneapolis Activities Fair
+
 ~October 29th (Last Saturday in October)
 Software Design Competition ([[SDC]])
 
