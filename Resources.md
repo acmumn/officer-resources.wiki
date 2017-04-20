@@ -6,6 +6,10 @@ http://sesb.umn.edu/
 
 sesb@umn.edu
 
+###[[Student Services Fees]]
+This is where we get lots of money.  Check this site often.
+http://www.studentservicesfees.umn.edu/
+
 ### Gopherlink
 Gopherlink is how the university manages student groups.  Gopherlink has many of the basic tools needed for a student group to function.  Even if your group has a website already, you should keep your Gopherlink up to date for University reference.
 https://gopherlink.umn.edu/
