@@ -29,6 +29,10 @@ https://wwws.cs.umn.edu/forms/index.cgi?form_id=244
 Coffman Memorial Union, the St. Paul Student Center, and Outdoor Spaces
 http://sua.umn.edu/reservations/
 
+Outdoor Spaces
+http://outdoor.umn.edu/
+http://ems.umn.edu/SUA_VirtualEMS/
+
 ## Permits
 http://sua.umn.edu/reservations/policies/
 
