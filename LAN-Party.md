@@ -21,3 +21,4 @@ Order pizza for 6:30 and 8:30, expect arrival at 7 and 9, advertise food times a
 For Spring order approximately 50 and 50 pizzas, for Fall order 40 and 40 pizzas.  
 For Fall order approximately $150 worth of Pop. 3x as much Mt Dew as other drinks.
 For Spring order approximately $180 worth of Pop.  3x as much Mt Dew as other drinks.
+Store Pop for snack store separately.  If we run out for LAN or cookout, track how many are taken from snack store stock.
