@@ -8,7 +8,7 @@
 + **[[Secretary]]** <br> [Noah Wrolson](mailto:vince160@umn.edu)
 + **[[Membership]]** <br> [Sam Bares](mailto:yaoxx292@umn.edu)
 + **[[Community Ambassador]]** <br> [Alison Gould](mailto:wiber040@umn.edu)
-+ **[[Webmaster]]** <br> [Kate Kuehl](mailto:kuehl088@umn.edu)
++ **[[Webmaster]]** <br> [Nathan Ringo](mailto:ringo025+acm@umn.edu)
 + **[[Systems Administrator]]** <br> [Brian Green](mailto:gree1994@umn.edu)
 + **[[Systems Administrator Jr.]]** <br> [Levi Mathwig](mailto:mathw011@umn.edu)
 
