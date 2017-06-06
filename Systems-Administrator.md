@@ -26,8 +26,7 @@ Send an email to `operator@cs.umn.edu` and CC `acm@umn.edu` with the updated `me
 > 
 > Thanks,
 > 
-> Your Name
-> System Admin, ACM
+> Your Name, System Admin, ACM
 
 ## SDC
 
