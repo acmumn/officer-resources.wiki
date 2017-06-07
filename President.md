@@ -16,3 +16,9 @@ Keep the well being of your officers in mind. Ask them how they are doing. If th
 
 In order to keep communication transparent and moving quickly, require that all officers enable desktop notifications from Slack, as well as CC all ACM related emails to acm@umn.edu on EVERY response.
 Update this wiki constantly, and repeatedly encourage your officers to do the same.
+
+## ACM National login
+http://www.acm.org/chapters/chapter-administrative-interface
+
+## MyACM login
+https://myacm.acm.org/dashboard.cfm?svc=errors&em=myACM%20is%20a%20service%20for%20individual%20members%20of%20ACM%2E%20%20It%20is%20not%20available%20for%20Libraries%2C%20Chapters%2C%20or%20Consortia%2E
