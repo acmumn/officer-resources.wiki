@@ -35,7 +35,7 @@ This should be done once a week if you want to avoid taking overwhelming shoppin
 
 6. The snacks spreadsheet is in the ACM folder under the treasurer's stuff. Double check/update each price and quantity there, then update the website and the paper on the fridge.
 
-7. The receipt from your trip goes into the accordion thingy in the treasurer's drawer in the server room.
+7. The receipt from your trip goes into the accordion thingy in the treasurer's drawer in the server room.  Make sure you create separate transactions if you are making purchases for events or for anything reimbursed by SUA or the department.
 
 **Updating the snacks website**
 
