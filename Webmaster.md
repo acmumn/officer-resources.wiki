@@ -2,7 +2,7 @@
 
 The webmaster is basically responsible for anything regarding ACM that involves code. The webmaster:
 - Manages the ACM UMN Website
-- Manages MinneHack Website
+- Manages MinneHack Website - https://github.com/minnehack
 - Manages Software Design Competition
 - Manages LAN Party Page
 - Manages Snack Store Site
