@@ -26,3 +26,6 @@ Events:
 
 ## Advice
 You are the secret power behind the throne, do not let the others know of your ambitions.
+
+## ACM National login
+http://www.acm.org/chapters/chapter-administrative-interface
