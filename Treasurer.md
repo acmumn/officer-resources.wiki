@@ -8,9 +8,11 @@ Maintain documents relative to expenses, income, and lost/damaged property
 
 Pay Taxes
 
+Submit annual fiscal reports to ACM National
+
 Manage purchases for events including food, prizes, swag, etc.
 
-Make and track all regular purchaces for ACM
+Make and track all regular purchases for ACM
 
 Keep the ACM room, server closet, and fridge clean
 
