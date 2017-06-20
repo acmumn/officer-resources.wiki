@@ -1,0 +1,1 @@
+In conjunction with IEEE, ACM UMN hosts two LAN Parties each year, one the week before Thanksgiving in Fall Semester, and one at the end of CSE week in Spring semester.
