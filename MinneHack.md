@@ -41,7 +41,11 @@ In previous years, two officers, usually the president or vice president and the
 ## Treasurer Duties
 The Treasurer should work closely with the Community Ambassador on sponsorship matters. The treasurer is responsible for organizing buses and ordering food, supplies, and prizes for MinneHack and keeping track of the event's budget. The treasurer must also ensure that travel reimbursements are payed for after the event.
 
-## Membership Duties
-The Membership officer should organize volunteers for MinneHack and help train them in the day-of. The membership officer should help create promotional materials and advertise MinneHack as well as advertising ACM UMN at MinneHack.
+## Membership Officer Duties
+The Membership officer should organize volunteers for MinneHack and help train them in the day-of. The membership officer should help create promotional materials and advertise MinneHack as well as advertising ACM UMN at MinneHack. Membership should ensure that MinneHack is advertised in ACM UMN's newsletter.
+ 
+## Sys Admin Duties
+The Systems Administrator is in charge of keeping the network up during the event. This includes making sure that we have enough switches and cables, solving issues when people unplug things or things break, and ensuring that the wifi can handle everyone. This should keep you busy for most of the event, especially the first half.
 
-
+## Webmaster Duties
+The webmaster should ensure that the MinneHack website is up to date and that sponsor logos are added as they are acquired. The webmaster should also help the Sys Admin out with network stuff prior to and during the event.
