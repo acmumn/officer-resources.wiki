@@ -1,7 +1,8 @@
 ## What is MinneHack?
 MinneHack is ACM UMN's annual hackathon (software development competition.) Most hackathons take place over a 24 hour period and include a number of teams of up to four students. Previous iterations of MinneHack (originally branded UHack) have attracted over 300 students from colleges and universities across the country, making Minnehack the largest hackathon in the Twin Cities. Competitors consist of highly motivated software engineers, many of whom are eligible for recruiting.
 
-### Promoting the event on campus
+## Community Ambassador Duties
+### Promoting the event
 
 Add the event to the ACM calendar (acmumn@gmail.com) and then add the event to the SESB calendar by inviting umn.edu_gg7tvi7eaca0vmfluskkljb894@group.calendar.google.com to the event
 
@@ -13,10 +14,15 @@ Printing glossy posters can be done by emailing designs to operator@cs.umn.edu.
 
 Radio adverts for free for student groups?
 
+We also like to promote MinneHack via ACM UMN's FaceBook page, the MinneHack twitter account, our newsletter, and both ACM UMN's and MinneHack's websites.
+
+It is also good to reach out to other student chapters about MinneHack, particularly where we'll be sending buses.
+
 ### Room reservations
 
-Coffman Memorial Union, the St. Paul Student Center, and Outdoor Spaces http://sua.umn.edu/reservations/
+The room for MinneHack should be reserved about 20-24 months in advance. In previous years, we've used the Coffman Great Hall for MinneHack, but the event could also be held in McNamara Alumni Center provided they have enough power (as of 2017 they don't). It might be worth talking to people at McNamara about this to see if they could accommodate the event in the future.
 
+Reserve Coffman Memorial Union, the St. Paul Student Center, and Outdoor Spaces at: http://sua.umn.edu/reservations/
 
 ### Permits
 
