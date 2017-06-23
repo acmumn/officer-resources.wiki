@@ -8,6 +8,8 @@ Take Meeting Minutes
 
 Maintain and organize the Google Drive and other data, documents, and files
 
+Maintain our chapter account on the ACM National site: update officer/member list, post our major events there
+
 Keep the Snack Store stocked, and clean the room, server closet, and fridge
 
 Remind the President of important dates
