@@ -8,7 +8,7 @@ Maintain documents relative to expenses, income, and lost/damaged property
 
 Pay Taxes
 
-Submit annual fiscal reports to ACM National
+Submit annual fiscal reports to ACM National (July)
 
 Manage purchases for events including food, prizes, swag, etc.
 
