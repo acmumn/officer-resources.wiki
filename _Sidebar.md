@@ -3,7 +3,7 @@
 #### 2016-2017 Officers
 
 + **[[President]]** [Ari Bible](mailto:bible012@umn.edu)
-+ **[[Vice President]]** <br> [Alisoun Gould](mailto:gould112@umn.edu)
++ **[[Vice President]]** <br> [Alison Gould](mailto:gould112@umn.edu)
 + **[[Treasurer]]** <br> [Helen Larson](mailto:lars5188@umn.edu)
 + **[[Secretary]]** <br> [Noah Wrolson](mailto:wrols009@umn.edu)
 + **[[Membership]]** <br> [Josh Folkerds](mailto:folke086@umn.edu)
