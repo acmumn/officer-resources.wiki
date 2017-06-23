@@ -38,8 +38,13 @@ Other than the signups, you might also want some other things to entice people t
 Also, **stand in front of the table**. Something about being behind the table makes you seem more distant. You want to seem friendly and approachable, and hopefully that will reflect back on the club. It also makes it less awkward to call out to people wandering around the table. **Don't just wait for people to stop at your table. Try to pull in anyone you can.**
 
 ## Promotional materials
+### Printable Materials
 
 There are a few printable things in the Membership Drive folder; posters, fliers, that kind of thing. The SVGs are meant to be opened and edited with [Inkscape](https://inkscape.org/). Making them with Inkscape means we can scale them to whatever size we want and not lose any visual clarity. Additionally, you'll need to install the [Droid](https://fonts.google.com/specimen/Droid+Sans) fonts for the posters to render correctly.
+
+### Live Event Promotion
+
+It's cool to have interesting things that light up, fly or do cool stuff at the table/booth when you're promoting the club. We have a drone that can be used for this purpose, and hopefully no one will decide to hack it while we're demoing >.< Projects by ACM members could also be neat for display if we ever get around to those 3D printers. It's also a possibility to bring the Oculus out more often than just at LAN parties.
 
 ## Specific event advice
 
