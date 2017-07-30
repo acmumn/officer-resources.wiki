@@ -1,6 +1,6 @@
 ## Duties
 
-Maintain ACM National Membership
+Maintain ACM National Membership: update list of members and officers, and submit annual report (July)
 
 Manage the ACM UMN Calendar and Remember Important Things
 
