@@ -16,11 +16,28 @@ Radio adverts for free for student groups?
 
 ### Room reservations
 
-Regular classrooms and OIT labs: https://astra-prd.oit.umn.edu/AstraProd/Events/EventReqIntroForm.aspx?ReturnURL=%2FAstraProd%2FPortal%2FUserPortal.aspx,/AstraProd/Portal/UserPortal.aspx
+RESERVE ROOMS AT LEAST 2 WEEKS IN ADVANCE
+
+Regular classrooms and OIT labs: https://www.aaiscloud.com/UMN/Portal/GuestPortal.aspx
 
 Keller Atrium and other special rooms: ocmevent@umn.edu
 
 CS Computer Labs: https://wwws.cs.umn.edu/forms/index.cgi?form_id=244
+
+###Directions for Regular Classroom Reservation
+
+To request a room you need to be listed as an officer on GopherLink and signed into your UMN account. 
+
+Room requests must be done through the event request form. The Twin Cities General Purpose Classroom form gives you most of the usable rooms in Keller. 
+
+Things to Know Before Requesting An Event:
+1. Event Name
+2. Event Description
+3. Estimated Attendance
+4. Time of event
+5. ACM's student group ID: 1120
+
+To get to the schedule showing available rooms/times to schedule input the date and time in the calendar (be sure to leave at least 30 minutes before the start and after the end for setting things up/making sure it's empty). The entire form needs to be filled out before you will be able to request a room. After the event is created you can select it and request a room. Change the filter from ALL GPC to Keller Hall to find available rooms in Keller. Make sure you submit the form once you've requested a room, you should get a confirmation email after you are done. 
 
 ### Permits
 
