@@ -53,3 +53,13 @@ When you need to purchase things like printer toner or markers, you should go th
 If the item you need is in there, then there should also be a link by it that a past treasurer may have used to purchase this item. You take this link and send it to Phil Croteau. You nicely email him and request whatever supplies you need, then add that link and tell him that if he doesn't already have a place to get said supplies, this is where you think he should get them. Note that you don't actually have to use whatever link is listed in the document if you have a better one.
 
 Now, if the link/supply isn't in the document, you'll just have to find your own and update the document. When you get the receipt email from Phil, make sure to forward it to ACM's email.  
+
+**Deposits**
+
+You should try to make a deposit about once a month. Some situations might require you to deposit more frequently.
+
+Deposit at USBank, there's one off of Washington just a few blocks from Keller. You will need ACM's debit card (that should have your name on it).
+
+Before depositing sort and count the cash, it makes the process much easier for the teller.
+
+Use the coin machine prior to getting in line. If you have any checks endorse them with your name (not ACM) before you make it to the teller. 
