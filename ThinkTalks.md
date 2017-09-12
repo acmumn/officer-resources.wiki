@@ -14,7 +14,7 @@ Printing glossy posters can be done by emailing designs to operator@cs.umn.edu.
 
 Radio adverts for free for student groups?
 
-### Room reservations
+### Room Reservations
 
 RESERVE ROOMS AT LEAST 2 WEEKS IN ADVANCE
 
@@ -24,7 +24,7 @@ Keller Atrium and other special rooms: ocmevent@umn.edu
 
 CS Computer Labs: https://wwws.cs.umn.edu/forms/index.cgi?form_id=244
 
-###Directions for Regular Classroom Reservation
+### Directions for Regular Classroom Reservation
 
 To request a room you need to be listed as an officer on GopherLink and signed into your UMN account. 
 
