@@ -49,3 +49,5 @@ The Systems Administrator is in charge of keeping the network up during the even
 
 ## Webmaster Duties
 The webmaster should ensure that the MinneHack website is up to date and that sponsor logos are added as they are acquired. The webmaster should also help the Sys Admin out with network stuff prior to and during the event.
+
+See Also: https://github.com/minnehack/minnehack.github.io/wiki
