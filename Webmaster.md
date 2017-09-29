@@ -12,3 +12,8 @@ The webmaster is basically responsible for anything regarding ACM that involves 
 ## Advice
 Delegate some of the above tasks to anyone willing and able to help.
 Find someone who you can mentor and who might be willing and, with your guidance, able to become a good webmaster when you graduate or retire.
+
+## Valid Methods of Team Communication
+
+ - IRC
+ - Burning bottles tossed through doorways
