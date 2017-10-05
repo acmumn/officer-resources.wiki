@@ -17,6 +17,9 @@ Keep the well being of your officers in mind. Ask them how they are doing. If th
 In order to keep communication transparent and moving quickly, require that all officers enable desktop notifications from Slack, as well as CC all ACM related emails to acm@umn.edu on EVERY response.
 Update this wiki constantly, and repeatedly encourage your officers to do the same.
 
+## Some Things to Know
+The Treasurer and the Vice President or (not xor) the President should be on the ACM bank account. Two of these officers should have ACM debit cards.
+
 ## ACM National login
 http://www.acm.org/chapters/chapter-administrative-interface
 
