@@ -2,6 +2,7 @@
 
 Sign up in July-ish via email from CSE / Ben Koch. The one that's held in the Lind Courtyard. Entirely Science and Engineering clubs, presenting to freshman. It's around three hours in length, and it's usually still pretty hot and sunny when it happens.
 
++ Have the table staffed with 3-4 representatives throughout the event. 
 + Tables aren't set up for you; you'll have to carry them out of Lind and into the courtyard yourself. They're pretty heavy, too. Either bring your own, lighter, plastic table, or be prepared to carry it. It's not that long of a distance, so it's not too bad. Bring the ACM UMN table skirt. Bring
 + Make sure to bring plenty of water. You'll be outside and in the sun, and you don't want to lose your voice. You'll also be pretty thirsty.
 + **Bring sunscreen and bug spray**.
