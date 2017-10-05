@@ -17,3 +17,7 @@
 + [[Software Design Competition]]
 + [[ThinkTalks]]
 + [[Keller LAN Party]]
+
+### Other Events
++ [[Welcome Week Fairs]]
++ [[Paint the Bridge]]
