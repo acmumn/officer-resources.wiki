@@ -50,7 +50,8 @@ Sometimes other members will keep an eye on how stocked the store is, but just m
 ### Buying new supplies for ACM
 When you need to purchase things like printer toner or markers, you should go through the department. If you go to your treasurer folder inside ACM's folder there will be a file called "Shopping list." 
 
-If the item you need is in there, then there should also be a link by it that a past treasurer may have used to purchase this item. You take this link and send it to Phil Croteau. You nicely email him and request whatever supplies you need, then add that link and tell him that if he doesn't already have a place to get said supplies, this is where you think he should get them. Note that you don't actually have to use whatever link is listed in the document if you have a better one.
+If the item you need is in there, then 
+there should also be a link by it that a past treasurer may have used to purchase this item. You take this link and send it to Phil Croteau. You nicely email him and request whatever supplies you need, then add that link and tell him that if he doesn't already have a place to get said supplies, this is where you think he should get them. Note that you don't actually have to use whatever link is listed in the document if you have a better one.
 
 Now, if the link/supply isn't in the document, you'll just have to find your own and update the document. When you get the receipt email from Phil, make sure to forward it to ACM's email.  
 
@@ -63,3 +64,10 @@ Deposit at USBank, there's one off of Washington just a few blocks from Keller. 
 Before depositing sort and count the cash, it makes the process much easier for the teller.
 
 Use the coin machine prior to getting in line. If you have any checks endorse them with your name (not ACM) before you make it to the teller. 
+
+## Paying Taxes
+### Registering as a 501c3
+We are already registered as a 501c3, to continue being a 501c3 we need to file Form 990 yearly. This may change if we start to intake more than $200,000 or less than $50,000 yearly. 
+To file the 990 use [this link](https://www.irs.gov/forms-pubs/about-form-990), there will be a link to a PDF for the form and an informational PDF. 
+
+Our fiscal year runs July 1st to June 30th. 
