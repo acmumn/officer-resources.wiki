@@ -1,5 +1,7 @@
 ## Duties
 
+KEEP A DETAILED LEDGER (THIS WILL MAKE YOUR LIFE MUCH EASIER)
+
 Take care of the ACM Snack Store
 
 Create maintain, and submit department and SSF budgets for each semester, event, yearly SUA funding proposal, semesterly CS funding proposal, and individual SUA grants
