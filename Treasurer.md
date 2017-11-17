@@ -82,4 +82,6 @@ Use the coin machine prior to getting in line. If you have any checks endorse th
 We are already registered as a 501(c)(3), to maintain this status we need to file Form 990 yearly. This may change if we start to intake more than $200,000 or less than $50,000 yearly. 
 To file the 990 use [this link](https://www.irs.gov/forms-pubs/about-form-990), there will be a link to a PDF for the form and an informational PDF. 
 
+Our tax repo is here: https://github.com/acmumn/taxes
+
 Our fiscal year runs July 1st to June 30th. This means that taxes must be filed by November 15th.
