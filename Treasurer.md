@@ -22,6 +22,10 @@ Maintain tidy filing cabinets
 
 ## Advice
 
+## Records for Special Circumstances
+If, in your officership, ACM UMN is awarded any special circumstances or rights as a student organization, 
+MAKE SURE TO GET A HARD COPY from any official involved. Make sure to UPLOAD A COPY OF THIS TO OUR DRIVE. Then store the hard copy in our physical records. 
+
 ### Student Services Fees (SSF) Funding
 
 Student Services Fees tasks occur once per semester, in October and March-ish. Spring Programming requests happen in the Fall, and Fall Programming and Yearly Operational requests go in in the Spring. Don't be afraid to ask for more funding than we have in the past; many student groups get the majority of their funding here, and the committee has encouraged us to be more ambitious in requests, especially programming requests. A group of about four people should be dedicated to working on each SSF request; they can be a lot of work, so don't procrastinate.
