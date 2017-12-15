@@ -9,9 +9,9 @@
 + **[[Membership]]** <br> [Josh Folkerds](mailto:folke086@umn.edu)
 + **[[Community Ambassador]]** <br> [Christian Randle](mailto:randl075@umn.edu)
 + **[[Webmaster]]** <br> [Nathan Ringo](mailto:ringo025+acm@umn.edu)
++ **[[Webmaster Jr.]]** <br> [Michael Zhang](mailto:zhan4854@umn.edu)
 + **[[Systems Administrator]]** <br> [Brian Green](mailto:gree1994@umn.edu)
-+ **[[Systems Administrator Jr.]]** <br> [Levi Mathwig](mailto:mathw011@umn.edu)
 
 - - - - -
 
-+ **[[Faculty Advisor]]** <br> [Luc Nelson](mailto:nels1912@umn.edu)
++ **[[Faculty Advisor]]** <br> [Shana Watters](mailto:watt0087@umn.edu)
