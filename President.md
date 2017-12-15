@@ -20,6 +20,10 @@ Update this wiki constantly, and repeatedly encourage your officers to do the sa
 ## Some Things to Know
 The Treasurer and the Vice President or (not xor) the President should be on the ACM bank account. Two of these officers should have ACM debit cards.
 
+## Records for Special Circumstances
+If, in your officership, ACM UMN is awarded any special circumstances or rights as a student organization, 
+MAKE SURE TO GET A HARD COPY from any official involved. Make sure to UPLOAD A COPY OF THIS TO OUR DRIVE. Then store the hard copy in our physical records. 
+
 ## ACM National login
 http://www.acm.org/chapters/chapter-administrative-interface
 
