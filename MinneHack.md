@@ -51,3 +51,43 @@ The Systems Administrator is in charge of keeping the network up during the even
 The webmaster should ensure that the MinneHack website is up to date and that sponsor logos are added as they are acquired. The webmaster should also help the Sys Admin out with network stuff prior to and during the event.
 
 See Also: https://github.com/minnehack/minnehack.github.io/wiki
+
+## Email Templates
+When responding, your tone should be professional, but also upbeat and passionate.
+
+Q:
+I'm a minor / highschooler. Can I still come?
+
+A:
+MinneHack welcomes any students of the 2016-2017 school year, including high schoolers! If you'll be 18 by the time of the event, feel free to tell us you are over 18 for the purposes of MinneHack. As for your colleagues who aren't, just be sure they don't check that box so we'll have it on record. Closer to the event we'll be sending out a waiver to the email address they provided. In order to stay overnight they'll have to have a parent/legal guardian fill it out and sign it.
+
+Besides that, your registration/attendance will act exactly the same as those in college/over 18. We're looking forward to seeing you at MinneHack 2017!
+
+Happy Hacking!
+
+Q:
+I don't have much coding experience. Is it worthwhile for me to come?
+
+A:
+You must be a student to compete at MinneHack, but other than that, we have no technical requirements, so I'd encourage you to attend! Though you probably won't take home any prizes as a first-timer, attending is a great way to meet and learn from other people. MinneHack will help give you an idea of what working on a team under time pressure can be like, and it's also a good place to learn about job opportunities in software development if that interests you. You should definitely come to MinneHack if you're interested in any of these things - no matter what, you'll get some free food, swag, and new connections with other people interested in computer science.
+
+I look forward to seeing you at MinneHack!
+
+
+Q:
+Is there a bus from the airport to the venue?
+
+A:
+No busses will be stopping at the MSP airport, but you can conveniently travel from the airport to our venue via light rail train.
+Simply board the Blue line train to Minneapolis from your terminal and travel to the US Bank Stadium station. There, transfer to the Green Line toward St. Paul, and exit the train at East Bank Station. The venue is only about two blocks from this station. You should also able to use any navigation app to find these name directions, but I hope that I've been helpful. 
+
+I look forward to seeing you at MinneHack 2018!
+
+
+Q:
+Wait, how does travel reimbursement work?
+
+A:
+I'm glad to hear that you're considering attending MinneHack this year. Thanks to our generous sponsors, we do guarantee up to $100 in travel reimbursement to all attendees. If you spent more than $100, only $100 will be covered. Just save your receipts, and have them ready at the event. Reimbursement is supplied in the form of checks mailed out immediately following the event.
+
+I hope that that assuages any concerns you may have had, and I look forward to seeing you at MinneHack 2018!
