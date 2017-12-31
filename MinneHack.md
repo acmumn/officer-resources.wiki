@@ -56,6 +56,13 @@ See Also: https://github.com/minnehack/minnehack.github.io/wiki
 When responding, your tone should be professional, but also upbeat and passionate.
 
 Q:
+Am I registered?
+
+A:
+You're marked in our records as being registered (assuming you registered with the address **FILL ME IN**).
+We'll be sending out an RSVP email on New Year's to all registered participants.
+
+Q:
 I'm a minor / highschooler. Can I still come?
 
 A:
