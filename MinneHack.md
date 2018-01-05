@@ -38,6 +38,10 @@ One of the most important jobs of the Community Ambassador is to obtain and comm
 
 In previous years, two officers, usually the president or vice president and the community ambassador, have attended DevOpsDays Minneapolis (held in late July) to scout out and network with MinneHack sponsors. Though tickets are spendy, obtaining even one sponsor from this will negate those costs. Officers attending should dress professionally and prepare an outline of which attending companies they most want to target and why.
 
+## Travel Reimbursement
+
+We offer travel reimbursment up to $100 per participant. In the future, due to budget constraints, we will likely need to develop an application process for these reimbursements to ensure that we do not promise more than we can afford. To receive reimbursments, participants need to present thier receipts and proof of attendance.
+
 ## Treasurer Duties
 The Treasurer should work closely with the Community Ambassador on sponsorship matters. The treasurer is responsible for organizing buses and ordering food, supplies, and prizes for MinneHack and keeping track of the event's budget. The treasurer must also ensure that travel reimbursements are payed for after the event.
 
