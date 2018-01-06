@@ -103,3 +103,11 @@ A:
 I'm glad to hear that you're considering attending MinneHack this year. Thanks to our generous sponsors, we do guarantee up to $100 in travel reimbursement to all attendees. If you spent more than $100, only $100 will be covered. Just save your receipts, and have them ready at the event. Reimbursement is supplied in the form of checks mailed out immediately following the event.
 
 I hope that that assuages any concerns you may have had, and I look forward to seeing you at MinneHack 2018!
+
+Q:
+Will there be a theme, or can we do whatever we want?
+
+A:
+Hi, 
+
+As in past years, there will be a prompt which competitors will have to respond to. Work submitted at MinneHack should be produced at the event, not prepared beforehand, so the prompt will be announced until the day of the competition.
