@@ -52,8 +52,10 @@ The Membership officer should organize volunteers for MinneHack and help train t
 The Systems Administrator is in charge of keeping the network up during the event. This includes making sure that we have enough switches and cables, solving issues when people unplug things or things break, and ensuring that the wifi can handle everyone. This should keep you busy for most of the event, especially the first half.
 
 ## Webmaster Duties
-The webmaster should ensure that the MinneHack website is up to date and that sponsor logos are added as they are acquired. The webmaster should also help the Sys Admin out with network stuff prior to and during the event.
+The webmaster should ensure that the MinneHack website is up to date and that sponsor logos are added as they are acquired.
+The webmaster also manages our RSVP process. We typically send out emails requesting RSVPs from all registered students about a month before the event. We accept 30-50% more RSVPs than we hope to have attend the event; yes, the no-show rate is really this high.
 The webmaster is also responsible for managing day-of checkin at the event. This means making sure that cardreaders and corresponding code are up to snuff and that enough laptops and volunteers are available to manage checkin efficiently.
+The webmaster should also help the Sys Admin out with network stuff prior to and during the event.
 
 See Also: https://github.com/minnehack/minnehack.github.io/wiki
 
