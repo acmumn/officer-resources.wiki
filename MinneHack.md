@@ -30,6 +30,8 @@ http://sua.umn.edu/reservations/policies/
 
 SUA food permit: http://www.dehs.umn.edu/PDFs/foodpermit.pdf
 
+For the permit, we need to specify that food that is NOT individually packaged (Qdoba, sandwich platters, pizza) must be served by servers wearing gloves.  It also must be protected by a sneeze guard or other protection (separate table). Files are located in MH folder on GitHub
+
 ## Sponsorship
 
 One of the most important jobs of the Community Ambassador is to obtain and communicate with sponsors for ACM's events. For MinneHack, a spreadsheet containing information about sponsor companies, sponsor contacts, and each's interest in the even should be upkept. In association with the President and Vice President, the Community Ambassador must network with sponsor contacts, communicate the purpose and benefits of sponsoring the event, and track funds as they are committed. The Events folder in the ACM google drive should have documents from past years that will be helpful in giving new officers an idea of what they need to do.
