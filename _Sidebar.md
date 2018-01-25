@@ -8,9 +8,9 @@
 + **[[Secretary]]** <br> [Noah Wrolson](mailto:wrols009@umn.edu)
 + **[[Membership]]** <br> [Josh Folkerds](mailto:folke086@umn.edu)
 + **[[Community Ambassador]]** <br> [Christian Randle](mailto:randl075@umn.edu)
-+ **[[Webmaster]]** <br> [Nathan Ringo](mailto:ringo025+acm@umn.edu)
-+ **[[Webmaster Jr.]]** <br> [Michael Zhang](mailto:zhan4854@umn.edu)
-+ **[[Systems Administrator]]** <br> [Brian Green](mailto:gree1994@umn.edu)
++ **[[Webmaster]]** <br> [Michael Zhang](mailto:zhan4854@umn.edu)
++ **[[Webmaster Jr.]]** <br> [Louis Goessling](mailto:goess006@umn.edu)
++ **[[Systems Administrator]]** <br> [Nathan Ringo](mailto:ringo025@umn.edu)
 
 - - - - -
 
