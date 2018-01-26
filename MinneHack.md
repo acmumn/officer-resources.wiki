@@ -24,6 +24,8 @@ The room for MinneHack should be reserved about 20-24 months in advance. In prev
 
 Reserve Coffman Memorial Union, the St. Paul Student Center, and Outdoor Spaces at: http://sua.umn.edu/reservations/
 
+Pallet jack can be gotten from Keller 1-214
+
 ### Permits
 
 http://sua.umn.edu/reservations/policies/
