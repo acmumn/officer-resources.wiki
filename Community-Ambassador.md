@@ -17,8 +17,7 @@ Printing glossy posters can be done by emailing designs to operator@cs.umn.edu.
 Radio adverts for free for student groups?
 
 ## Room reservations
-Regular classrooms and OIT labs:
-https://astra-prd.oit.umn.edu/AstraProd/Events/EventReqIntroForm.aspx?ReturnURL=%2FAstraProd%2FPortal%2FUserPortal.aspx,/AstraProd/Portal/UserPortal.aspx
+Regular classrooms and OIT labs: https://www.aaiscloud.com/UMN/Portal/GuestPortal.aspx
 
 Keller Atrium and other special rooms:
 ocmevent@umn.edu
