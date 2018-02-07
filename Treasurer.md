@@ -33,8 +33,9 @@ Student Services Fees tasks occur once per semester, in October and March-ish. S
 SSF requires that representatives from each group attend several workshops in order to request funds. Be aware of these.
 
 The public google drive folder containing SSF info can be found [here](https://drive.google.com/drive/folders/0B6wjsN2RfD36NFhVUzZDekplYWc).
+This folder is useful; it contains guides and rules. READ AND FOLLOW THEM.
 
-If you ever have any questions about SSF things, email Sara Carvell (scarvell@umn.edu); she's very helpful and appreciates people who work hard, so show her that you're making your best effort. While working on requests, be sure to attend Sara's office hours for help and tips. If you have tech /  spreadsheet issues, contact Viswa Challa (chall082@umn.edu). 
+If you ever have any questions about SSF things, email Sara Carvell (scarvell@umn.edu); she's very helpful and appreciates people who work hard, so show her that you're making your best effort. While working on requests, be sure to attend Sara's office hours for help and tips. If you have tech/spreadsheet issues, contact Viswa Challa (chall082@umn.edu). 
 
 ### Snack Duties:
 
@@ -86,6 +87,7 @@ Use the coin machine prior to getting in line. If you have any checks endorse th
 We are already registered as a 501(c)(3), to maintain this status we need to file Form 990 yearly. This may change if we start to intake more than $200,000 or less than $50,000 yearly. 
 To file the 990 use [this link](https://www.irs.gov/forms-pubs/about-form-990), there will be a link to a PDF for the form and an informational PDF. 
 
+As the Treasurer, you're responsible for ACM's tax documents. If you're new and haven't yet, fill out, scan (before entering your SSN), save, and mail the IRS Form 8822-B. SSF requires that we prove that we've done this yearly.
 Our tax repo is here: https://github.com/acmumn/taxes
 
 Our fiscal year runs July 1st to June 30th. This means that taxes must be filed by November 15th.
