@@ -117,3 +117,20 @@ A:
 Hi, 
 
 As in past years, there will be a prompt which competitors will have to respond to. Work submitted at MinneHack should be produced at the event, not prepared beforehand, so the prompt will be announced until the day of the competition.
+
+## Things we learned from the 2018 Feedback form.
+Explain Devpost - people want to view winning projects after the event.
+Help First Timers Know what to do - people are bad at asking for help.
+Better Teambuilding - I guess talk with MLH about this.
+Workshops or Entertainment during downtime/waits will help keep people happy.
+Food Restricted people should eat first to reduce contamination risk. Also actually order in accordance with accommodation requests.
+Order less food for Dinner 2 because people leave early.
+Coffman was way too cold - make sure that they don't act like the building has closed at night temperature-wise.
+Set Up electronic judging to keep on schedule and stuff.
+
+### Things that could have gone better
+People don't like having to do sponsor-related prompts - make the prompt optional and/or have more sub-prompts/options.
+We should have ordered more pizza - enough for 2-3 pieces each.
+We should have been more organized and prepared.
+People want (constant) snacks.
+
