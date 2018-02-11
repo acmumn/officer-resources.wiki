@@ -133,7 +133,7 @@ As in past years, there will be a prompt which competitors will have to respond 
 * We should have been more organized and prepared by
 * People want (constant) snacks.
 
-###Setup
+### Setup
 * Ask building manager to let us in early morning of the day, and make sure volunteers know to come early
 * Shoot for setup concluded by 4:00 PM
 * Need to inventory network switches before event
@@ -144,7 +144,7 @@ As in past years, there will be a prompt which competitors will have to respond 
 * Document HESTIA Configuration from 2018
 * Set up two switches, two laptops over Winter Break in Coffman to make sure everything works
 
-###Check In / Registration
+### Check In / Registration
 * Start check in earlier
 * Segment RSVP and Waitlist time segments, if you do not check in during RSVP period you are moved to waitlist
 * Automated Registration/RSVP System that integrates with Check-In
@@ -158,27 +158,27 @@ As in past years, there will be a prompt which competitors will have to respond 
 * Need to send reminder to them that they are RSVP’d (about a week before event)
 * 350 is the max number of participants we can admit
 
-###Food
+### Food
 * Make sure gluten-free food is actually allergy gluten-free
 * If a specific dietary need is not large enough to be specially accommodated, message them and tell them we have freezer/fridge space for them to bring food
 * Less Morning Fruit, More Evening Fruit
 * Less Mountain Dew, more Water / Other Sodas
 * Make sure we are following University Regulations for serving food at an event, as per the documents on the Wiki (we did this well in 2018, but the food permit application needs to have more specifics for 2019)
 
-###Discord
+### Discord
 * Talk with mentors beforehand about Discord and how they will be able to answer questions
 * Add basic moderation to discord channels
 
-###Sponsors
+### Sponsors
 * Make sure dataset is easily accessible/usable by students (not a huge Excel Spreadsheet)
 * Make sure emcee brings up Sponsors more
 
-###Coffman
+### Coffman
 * Make sure everyone knows not to leave the Great Hall after Coffman is closed
 
-###Schedule
+### Schedule
 * Make sure we keep to posted schedule
 * Have final judging done by 4:30
 
-###Spaces
+### Spaces
 * Reach out to MacNamara, Mariucci, Williams Arena about spaces, power concerning Minnehack 2020
