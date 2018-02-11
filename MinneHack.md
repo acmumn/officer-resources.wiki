@@ -1,7 +1,7 @@
 ## What is MinneHack?
 MinneHack is ACM UMN's annual hackathon (software development competition.) Most hackathons take place over a 24 hour period and include a number of teams of up to four students. Previous iterations of MinneHack (originally branded UHack) have attracted over 300 students from colleges and universities across the country, making Minnehack the largest hackathon in the Twin Cities. Competitors consist of highly motivated software engineers, many of whom are eligible for recruiting.
 
-## Community Ambassador Duties
+# Community Ambassador Duties
 ### Promoting the event
 
 Add the event to the ACM calendar (acmumn@gmail.com) and then add the event to the SESB calendar by inviting umn.edu_gg7tvi7eaca0vmfluskkljb894@group.calendar.google.com to the event
@@ -42,26 +42,28 @@ One of the most important jobs of the Community Ambassador is to obtain and comm
 
 In previous years, two officers, usually the president or vice president and the community ambassador, have attended DevOpsDays Minneapolis (held in late July) to scout out and network with MinneHack sponsors. Though tickets are spendy, obtaining even one sponsor from this will negate those costs. Officers attending should dress professionally and prepare an outline of which attending companies they most want to target and why.
 
+# Treasurer Duties
+The Treasurer should work closely with the Community Ambassador on sponsorship matters. The treasurer is responsible for organizing buses and ordering food, supplies, and prizes for MinneHack and keeping track of the event's budget. The treasurer must also ensure that travel reimbursements are payed for after the event.
+
 ## Travel Reimbursement
 
 We offer travel reimbursment up to $100 per participant. In the future, due to budget constraints, we will likely need to develop an application process for these reimbursements to ensure that we do not promise more than we can afford. To receive reimbursments, participants need to present thier receipts and proof of attendance.
 
-## Treasurer Duties
-The Treasurer should work closely with the Community Ambassador on sponsorship matters. The treasurer is responsible for organizing buses and ordering food, supplies, and prizes for MinneHack and keeping track of the event's budget. The treasurer must also ensure that travel reimbursements are payed for after the event.
-
-## Membership Officer Duties
+# Membership Officer Duties
 The Membership officer should organize volunteers for MinneHack and help train them in the day-of. The membership officer should help create promotional materials and advertise MinneHack as well as advertising ACM UMN at MinneHack. Membership should ensure that MinneHack is advertised in ACM UMN's newsletter.
  
-## Sys Admin Duties
+# Sys Admin Duties
 The Systems Administrator is in charge of keeping the network up during the event. This includes making sure that we have enough switches and cables, solving issues when people unplug things or things break, and ensuring that the wifi can handle everyone. This should keep you busy for most of the event, especially the first half.
 
-## Webmaster Duties
+# Webmaster Duties
 The webmaster should ensure that the MinneHack website is up to date and that sponsor logos are added as they are acquired.
 The webmaster also manages our RSVP process. We typically send out emails requesting RSVPs from all registered students about a month before the event. We accept 30-50% more RSVPs than we hope to have attend the event; yes, the no-show rate is really this high.
 The webmaster is also responsible for managing day-of checkin at the event. This means making sure that cardreaders and corresponding code are up to snuff and that enough laptops and volunteers are available to manage checkin efficiently.
 The webmaster should also help the Sys Admin out with network stuff prior to and during the event.
 
 See Also: https://github.com/minnehack/minnehack.github.io/wiki
+
+# Other Information
 
 ## Email Templates
 When responding, your tone should be professional, but also upbeat and passionate.
