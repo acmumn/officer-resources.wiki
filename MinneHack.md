@@ -18,6 +18,17 @@ We also like to promote MinneHack via ACM UMN's FaceBook page, the MinneHack twi
 
 It is also good to reach out to other student chapters about MinneHack, particularly where we'll be sending buses.
 
+## Sponsorship
+
+One of the most important jobs of the Community Ambassador is to obtain and communicate with sponsors for ACM's events. For MinneHack, a spreadsheet containing information about sponsor companies, sponsor contacts, and each's interest in the even should be upkept. In association with the President and Vice President, the Community Ambassador must network with sponsor contacts, communicate the purpose and benefits of sponsoring the event, and track funds as they are committed. The Events folder in the ACM google drive should have documents from past years that will be helpful in giving new officers an idea of what they need to do.
+
+### DevOpsDays
+
+In previous years, two officers, usually the president or vice president and the community ambassador, have attended DevOpsDays Minneapolis (held in late July) to scout out and network with MinneHack sponsors. Though tickets are spendy, obtaining even one sponsor from this will negate those costs. Officers attending should dress professionally and prepare an outline of which attending companies they most want to target and why.
+
+# Treasurer Duties
+The Treasurer should work closely with the Community Ambassador on sponsorship matters. The treasurer is responsible for organizing buses and ordering food, supplies, and prizes for MinneHack and keeping track of the event's budget. The treasurer must also ensure that travel reimbursements are payed for after the event.
+
 ### Room reservations
 
 The room for MinneHack should be reserved about 20-24 months in advance. In previous years, we've used the Coffman Great Hall for MinneHack, but the event could also be held in McNamara Alumni Center provided they have enough power (as of 2017 they don't). It might be worth talking to people at McNamara about this to see if they could accommodate the event in the future.
@@ -32,18 +43,7 @@ http://sua.umn.edu/reservations/policies/
 
 SUA food permit: http://www.dehs.umn.edu/PDFs/foodpermit.pdf
 
-For the permit, we need to specify that food that is NOT individually packaged (Qdoba, sandwich platters, pizza) must be served by servers wearing gloves.  It also must be protected by a sneeze guard or other protection (separate table). Files are located in MH folder on GitHub
-
-## Sponsorship
-
-One of the most important jobs of the Community Ambassador is to obtain and communicate with sponsors for ACM's events. For MinneHack, a spreadsheet containing information about sponsor companies, sponsor contacts, and each's interest in the even should be upkept. In association with the President and Vice President, the Community Ambassador must network with sponsor contacts, communicate the purpose and benefits of sponsoring the event, and track funds as they are committed. The Events folder in the ACM google drive should have documents from past years that will be helpful in giving new officers an idea of what they need to do.
-
-### DevOpsDays
-
-In previous years, two officers, usually the president or vice president and the community ambassador, have attended DevOpsDays Minneapolis (held in late July) to scout out and network with MinneHack sponsors. Though tickets are spendy, obtaining even one sponsor from this will negate those costs. Officers attending should dress professionally and prepare an outline of which attending companies they most want to target and why.
-
-# Treasurer Duties
-The Treasurer should work closely with the Community Ambassador on sponsorship matters. The treasurer is responsible for organizing buses and ordering food, supplies, and prizes for MinneHack and keeping track of the event's budget. The treasurer must also ensure that travel reimbursements are payed for after the event.
+For the permit, we need to specify that food that is NOT individually packaged (Qdoba, sandwich platters, pizza) must be served by servers wearing gloves.  It also must be protected by a sneeze guard or other protection (separate table). Files are located in MH folder on GitHub.
 
 ## Travel Reimbursement
 
