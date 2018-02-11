@@ -118,19 +118,67 @@ Hi,
 
 As in past years, there will be a prompt which competitors will have to respond to. Work submitted at MinneHack should be produced at the event, not prepared beforehand, so the prompt will be announced until the day of the competition.
 
-## Things we learned from the 2018 Feedback form.
-Explain Devpost - people want to view winning projects after the event.
-Help First Timers Know what to do - people are bad at asking for help.
-Better Teambuilding - I guess talk with MLH about this.
-Workshops or Entertainment during downtime/waits will help keep people happy.
-Food Restricted people should eat first to reduce contamination risk. Also actually order in accordance with accommodation requests.
-Order less food for Dinner 2 because people leave early.
-Coffman was way too cold - make sure that they don't act like the building has closed at night temperature-wise.
-Set Up electronic judging to keep on schedule and stuff.
+## Things we learned from MinneHack 2018.
+### Feedback Form Answers
+* Explain Devpost - people want to view winning projects after the event.
+* Help First Timers Know what to do - people are bad at asking for help.
+* Better Teambuilding - I guess talk with MLH about this.
+* Workshops or Entertainment during downtime/waits will help keep people happy.
+* Food Restricted people should eat first to reduce contamination risk. Also actually order in accordance with accommodation requests.
+* Order less food for Dinner 2 because people leave early.
+* Coffman was way too cold - make sure that they don't act like the building has closed at night temperature-wise.
+* Set Up electronic judging to keep on schedule and stuff.
+* People don't like having to do sponsor-related prompts - make the prompt optional and/or have more sub-prompts/options.
+* We should have ordered more pizza - enough for 2-3 pieces each.
+* We should have been more organized and prepared by
+* People want (constant) snacks.
 
-### Things that could have gone better
-People don't like having to do sponsor-related prompts - make the prompt optional and/or have more sub-prompts/options.
-We should have ordered more pizza - enough for 2-3 pieces each.
-We should have been more organized and prepared.
-People want (constant) snacks.
+###Setup
+* Ask building manager to let us in early morning of the day, and make sure volunteers know to come early
+* Shoot for setup concluded by 4:00 PM
+* Need to inventory network switches before event
+* Use label maker to give each piece of hardware an ID #
+* Move maps/setup details from Google Drive to Github Wiki
+* Adjust cable lengths between large switches and smaller switches (measure from center of table instead of edge)
+* Reserve Sleeping Mats at the Rec Center Beforehand / Rent Mats from REI 1 Month beforehand
+* Document HESTIA Configuration from 2018
+* Set up two switches, two laptops over Winter Break in Coffman to make sure everything works
 
+###Check In / Registration
+* Start check in earlier
+* Segment RSVP and Waitlist time segments, if you do not check in during RSVP period you are moved to waitlist
+* Automated Registration/RSVP System that integrates with Check-In
+* Buy more card readers
+* Will likely need some combination, as not everyone can be handled by card-readers
+* Publicly display who is checked in / how many people have been checked in
+* Have electronic “clipboard” sign in (basically a spreadsheet)
+* Will specify we are checking student ID’s, so have "Name as it appears on Student ID" instead of "Legal Name"
+* Sponsors need to know how many people are attending for goodie bags
+* Registration/RSVP system had poor feedback to user, needs to email them with confirmation of registration (and RSVP)
+* Need to send reminder to them that they are RSVP’d (about a week before event)
+* 350 is the max number of participants we can admit
+
+###Food
+* Make sure gluten-free food is actually allergy gluten-free
+* If a specific dietary need is not large enough to be specially accommodated, message them and tell them we have freezer/fridge space for them to bring food
+* Less Morning Fruit, More Evening Fruit
+* Less Mountain Dew, more Water / Other Sodas
+* Make sure we are following University Regulations for serving food at an event, as per the documents on the Wiki (we did this well in 2018, but the food permit application needs to have more specifics for 2019)
+
+###Discord
+* Talk with mentors beforehand about Discord and how they will be able to answer questions
+* Add basic moderation to discord channels
+
+###Sponsors
+* Make sure dataset is easily accessible/usable by students (not a huge Excel Spreadsheet)
+* Make sure emcee brings up Sponsors more
+
+###Coffman
+* Make sure everyone knows not to leave the Great Hall after Coffman is closed
+
+###Schedule
+* Make sure we keep to posted schedule
+* Have final judging done by 4:30
+
+###Spaces
+* Reach out to MacNamara, Mariucci, Williams Arena about spaces, power concerning Minnehack 2020
