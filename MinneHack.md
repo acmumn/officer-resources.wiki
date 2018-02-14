@@ -18,6 +18,8 @@ We also like to promote MinneHack via ACM UMN's FaceBook page, the MinneHack twi
 
 It is also good to reach out to other student chapters about MinneHack, particularly where we'll be sending buses.
 
+After the event, the primary sponsor contact, usually the CA, should send resumes out to sponsors in a follow-up email that says how the event went, includes photos and videos of the event, says thank you a whole bunch (because our sponsors are really vital and really do enable the event), and includes a survey about the sponsor experience.
+
 ## Sponsorship
 
 One of the most important jobs of the Community Ambassador is to obtain and communicate with sponsors for ACM's events. For MinneHack, a spreadsheet containing information about sponsor companies, sponsor contacts, and each's interest in the even should be upkept. In association with the President and Vice President, the Community Ambassador must network with sponsor contacts, communicate the purpose and benefits of sponsoring the event, and track funds as they are committed. The Events folder in the ACM google drive should have documents from past years that will be helpful in giving new officers an idea of what they need to do.
