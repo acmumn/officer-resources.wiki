@@ -136,6 +136,8 @@ As in past years, there will be a prompt which competitors will have to respond 
 * We should have ordered more pizza - enough for 2-3 pieces each.
 * We should have been more organized and prepared by
 * People want (constant) snacks.
+* Speak up closing and (especially) opening ceremony
+
 
 ### Setup
 * Ask building manager to let us in early morning of the day, and make sure volunteers know to come early
@@ -172,10 +174,13 @@ As in past years, there will be a prompt which competitors will have to respond 
 ### Discord
 * Talk with mentors beforehand about Discord and how they will be able to answer questions
 * Add basic moderation to discord channels
+* Make sure announcements posted same time as over speakers
 
 ### Sponsors
 * Make sure dataset is easily accessible/usable by students (not a huge Excel Spreadsheet)
+* Try to add more incentives to use datasets/API (participants saw little reason to use it in survey)
 * Make sure emcee brings up Sponsors more
+
 
 ### Coffman
 * Make sure everyone knows not to leave the Great Hall after Coffman is closed
