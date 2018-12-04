@@ -1,6 +1,6 @@
 ## [[Officer Wiki|Home]]
 
-#### 2016-2017 Officers
+#### 2018-2019 Officers
 
 + **[[President]]** [Isai Ortiz](mailto:ortiz113@umn.edu)
 + **[[Vice President]]** <br> [Helen Larson](mailto:lars5188@umn.edu)
