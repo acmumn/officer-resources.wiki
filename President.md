@@ -18,8 +18,9 @@ In order to keep communication transparent and moving quickly, require that all 
 Update this wiki constantly, and repeatedly encourage your officers to do the same.
 
 ## Some Things to Know
-The Treasurer and the Vice President or (not xor) the President should be on the ACM bank account. Two of these officers should have ACM debit cards.
-
+The Treasurer and the Vice President or (not xor) the President should be
+trained in the CS Purchasing system   
+  
 ## Records for Special Circumstances
 If, in your officership, ACM UMN is awarded any special circumstances or rights as a student organization, 
 MAKE SURE TO GET A HARD COPY from any official involved. Make sure to UPLOAD A COPY OF THIS TO OUR DRIVE. Then store the hard copy in our physical records. 

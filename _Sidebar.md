@@ -2,15 +2,14 @@
 
 #### 2016-2017 Officers
 
-+ **[[President]]** [Ari Bible](mailto:bible012@umn.edu)
-+ **[[Vice President]]** <br> [Alison Gould](mailto:gould112@umn.edu)
-+ **[[Treasurer]]** <br> [Helen Larson](mailto:lars5188@umn.edu)
-+ **[[Secretary]]** <br> [Noah Wrolson](mailto:wrols009@umn.edu)
-+ **[[Membership]]** <br> [Josh Folkerds](mailto:folke086@umn.edu)
-+ **[[Community Ambassador]]** <br> [Christian Randle](mailto:randl075@umn.edu)
++ **[[President]]** [Isai Ortiz](mailto:ortiz113@umn.edu)
++ **[[Vice President]]** <br> [Helen Larson](mailto:lars5188@umn.edu)
++ **[[Treasurer]]** <br> [Thomas Tang](mailto:lars5188@umn.edu)
++ **[[Secretary]]** <br> [Mike McPherson](mailto:mcphe160@umn.edu)
++ **[[Membership]]** <br> [Cassie Bleskachek](mailto:blesk011@umn.edu)
++ **[[Community Ambassador]]** <br> [Jack Stanek](mailto:stane046@umn.edu)
 + **[[Webmaster]]** <br> [Michael Zhang](mailto:zhan4854@umn.edu)
-+ **[[Webmaster Jr.]]** <br> [Louis Goessling](mailto:goess006@umn.edu)
-+ **[[Systems Administrator]]** <br> [Nathan Ringo](mailto:ringo025@umn.edu)
++ **[[Systems Administrator]]** <br> [Louis Goessling](mailto:goess066@umn.edu)
 
 - - - - -
 
