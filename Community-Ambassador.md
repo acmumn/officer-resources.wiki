@@ -16,6 +16,9 @@ Printing glossy posters can be done by emailing designs to operator@cs.umn.edu.
 
 Radio adverts for free for student groups?
 
+### Class visits
+Class visits are one of the best ways to promote events and membership in general. There exists [a (very janky) tool](https://github.com/acmumn/class-lister) to generate a CSV of all the classes in a given department for the current semester. To use, make sure you have Go set up on your machine and use `go build` to compile it. The program accepts a department code (e.g. `CSCI`) on `stdin`, otherwise if nothing is supplied it will try to list every class at the university (this takes forever!) so just run `./class-lister <<< CSCI > classes.csv` for simplicity. You can use the CSV to create a spreadsheet to delegate class visits.
+
 ## Room reservations
 Regular classrooms and OIT labs: https://www.aaiscloud.com/UMN/Portal/GuestPortal.aspx
 
