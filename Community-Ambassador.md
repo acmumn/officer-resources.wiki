@@ -48,4 +48,9 @@ ACM has an extensive list of sponsor contacts from past events (i.e. MinneHack) 
 ## Think Talks
 Think Talks allow representatives from companies to tell students about their products, their accomplishments, and their opportunities for students and graduates. ACM organizes space and advertises the talks, and companies cover the cost of food. It is important to get students to stay for the talk, not just grab pizza and leave.
 
-Organizing a talk is relatively simple. Find a sponsor who wants to send someone to talk about something interesting (this is often the hardest part), reserve the room, work with the Treasurer to get a pizza permit and a food order in, request that the sponsor create an advertisement for their event (oftentimes they have a template on hand they can use or some kind of marketing/graphic design department they can use. It really makes it look more professional and it also saves us a lot of work.) Get the posters printed and start hanging them around two weeks in advance.
+Organizing a talk is relatively simple. The following steps should cover most of the details of getting one going: 
+1. Find a sponsor who wants to send someone to talk about something interesting (this is often the hardest part!)
+2. Reserve the room in Astra.
+3. Work with the Treasurer to get a pizza permit and a food order in. Most likely, you'll go through the department for this.
+4. Request that the sponsor create an advertisement for their event. Oftentimes they have a template on hand they can use or some kind of marketing/graphic design department they can use. It really makes it look more professional and it also saves us a lot of work.
+5. Get the posters printed (i.e. email them to Mark Rapacz or the operator) and start hanging them around two weeks in advance. Put one on the job/event board and every pinboard in Keller.
