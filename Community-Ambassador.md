@@ -6,34 +6,22 @@ The community ambassador interacts with potential and current sponsors and promo
 Most promotional materials are designed using Inkscape. It's free and relatively easy to learn.
 
 ## Event and club promotion on campus
-Add the event to the ACM calendar (acmumn@gmail.com) and then add the event to the SESB calendar by inviting umn.edu_gg7tvi7eaca0vmfluskkljb894@group.calendar.google.com to the event
-
-Promoting via screens in Coffman Memorial Union: https://sua.umn.edu/groups/outreach/promotion/digital-signage/
-
-Promoting via screens in Keller Hall: You can  your advertisements to rapa0020@umn.edu, the Communications Coordinator for the CS Department, and he will post them on the Keller Hall Display. Send as a PDF at a ratio of 16:9 with resolution of 1920x1080. Create a document that is 34.14 inches x 19.2 inches.
-
-Printing glossy posters can be done by emailing designs to operator@cs.umn.edu.
-
-Radio adverts for free for student groups?
+These are the best ways to get your event out there!
+ - Add the event to the ACM calendar (acmumn@gmail.com) and then add the event to the SESB calendar by inviting umn.edu_gg7tvi7eaca0vmfluskkljb894@group.calendar.google.com to the event.
+ - Promoting via screens in Memorial Union. [Use this form.](https://sua.umn.edu/groups/outreach/promotion/digital-signage/)
+ - Promoting via screens in Keller Hall. You can email your advertisements to [Mark Rapacz](rapa0020@umn.edu), the Communications Coordinator for the CS Department, and he will post them on the Keller Hall Display. Send as a PDF at a ratio of 16:9 with resolution of 1920x1080. Create a document that is 34.14 inches x 19.2 inches.
+ - Printing glossy posters can be done by emailing designs to <operator@cs.umn.edu> or to Mark Rapacz. You can also try the [CS department poster printing form](https://docs.google.com/forms/d/e/1FAIpQLSfVDpc5zcfxw46ErC-iYzEdMj2Jfggg3wU7imZrl_sGPrheLw/viewform). It just might work!
+ - Radio K might do free advertisements for student groups. Something to look into.
 
 ### Class visits
 Class visits are one of the best ways to promote events and membership in general. There exists [a (very janky) tool](https://github.com/acmumn/class-lister) to generate a CSV of all the classes in a given department for the current semester. To use, make sure you have Go set up on your machine and use `go build` to compile it. The program accepts a department code (e.g. `CSCI`) on `stdin`, otherwise if nothing is supplied it will try to list every class at the university (this takes forever!) so just run `./class-lister <<< CSCI > classes.csv` for simplicity. You can use the CSV to create a spreadsheet to delegate class visits.
 
 ## Room reservations
-Regular classrooms and OIT labs: https://www.aaiscloud.com/UMN/Portal/GuestPortal.aspx
-
-Keller Atrium and other special rooms:
-ocmevent@umn.edu
-
-CS Computer Labs:
-https://wwws.cs.umn.edu/forms/index.cgi?form_id=244
-
-Coffman Memorial Union, the St. Paul Student Center, and Outdoor Spaces
-http://sua.umn.edu/reservations/
-
-Outdoor Spaces
-http://outdoor.umn.edu/
-http://ems.umn.edu/SUA_VirtualEMS/
+ - General purpose classrooms can be reserved through [Astra](https://www.aaiscloud.com/UMN/Portal/GuestPortal.aspx). Beware, it is very tricky to use properly.
+ - To reserve the Keller Atrium and other special rooms, email ocmevent@umn.edu
+ - To reserve CS Computer Labs, use [the department's form.](https://wwws.cs.umn.edu/forms/index.cgi?form_id=244)
+ - Memorial Union, the St. Paul Student Center, and Outdoor Spaces can be reserved [through SUA.](http://sua.umn.edu/reservations/)
+    - For [outdoor spaces](http://outdoor.umn.edu/), there is [another site you can use](http://ems.umn.edu/SUA_VirtualEMS/).
 
 ## Permits
 http://sua.umn.edu/reservations/policies/
