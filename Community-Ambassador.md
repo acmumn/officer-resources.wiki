@@ -9,7 +9,7 @@ Most promotional materials are designed using Inkscape. It's free and relatively
 These are the best ways to get your event out there!
  - Add the event to the ACM calendar (acmumn@gmail.com) and then add the event to the SESB calendar by inviting umn.edu_gg7tvi7eaca0vmfluskkljb894@group.calendar.google.com to the event.
  - Promoting via screens in Memorial Union. [Use this form.](https://sua.umn.edu/groups/outreach/promotion/digital-signage/)
- - Promoting via screens in Keller Hall. You can email your advertisements to [Mark Rapacz](rapa0020@umn.edu), the Communications Coordinator for the CS Department, and he will post them on the Keller Hall Display. Send as a PDF at a ratio of 16:9 with resolution of 1920x1080. Create a document that is 34.14 inches x 19.2 inches.
+ - Promoting via screens in Keller Hall. You can email your advertisements to [Mark Rapacz](mailto:rapa0020@umn.edu), the Communications Coordinator for the CS Department, and he will post them on the Keller Hall Display. Send as a PDF at a ratio of 16:9 with resolution of 1920x1080. Create a document that is 34.14 inches x 19.2 inches.
  - Printing glossy posters can be done by emailing designs to <operator@cs.umn.edu> or to Mark Rapacz. You can also try the [CS department poster printing form](https://docs.google.com/forms/d/e/1FAIpQLSfVDpc5zcfxw46ErC-iYzEdMj2Jfggg3wU7imZrl_sGPrheLw/viewform). It just might work!
  - Radio K might do free advertisements for student groups. Something to look into.
 
