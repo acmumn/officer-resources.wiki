@@ -51,6 +51,8 @@ There's pretty much nothing doing here.
 
 **TODO**
 
+ - Try and get money for fallback APs for MinneHack
+
 ## LAN Parties
 
 **TODO**
