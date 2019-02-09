@@ -49,10 +49,12 @@ For the permit, we need to specify that food that is NOT individually packaged (
 
 ## Travel Reimbursement
 
-We offer travel reimbursment up to $100 per participant. In the future, due to budget constraints, we will likely need to develop an application process for these reimbursements to ensure that we do not promise more than we can afford. To receive reimbursments, participants need to present thier receipts and proof of attendance.
+We offer travel reimbursement up to $100 per participant. In the future, due to budget constraints, we will likely need to develop an application process for these reimbursements to ensure that we do not promise more than we can afford. To receive reimbursements, participants need to present their receipts and proof of attendance.
 
 # Membership Officer Duties
-The Membership officer should organize volunteers for MinneHack and help train them in the day-of. The membership officer should help create promotional materials and advertise MinneHack as well as advertising ACM UMN at MinneHack. Membership should ensure that MinneHack is advertised in ACM UMN's newsletter.
+The Membership officer should advertise MinneHack to students, and contact related student groups and ACM chapters about advertising (https://www.acm.org/chapters/find-a-chapter). The Membership officer should also advertise ACM UMN at MinneHack.
+The Membership officer should organize or delegate the organization of volunteers for MinneHack and help train them in the day-of.
+The Membership officer should run check-in at the event.
  
 # Sys Admin Duties
 The Systems Administrator is in charge of keeping the network up during the event. This includes making sure that we have enough switches and cables, solving issues when people unplug things or things break, and ensuring that the wifi can handle everyone. This should keep you busy for most of the event, especially the first half.
