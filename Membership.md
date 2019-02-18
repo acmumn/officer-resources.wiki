@@ -8,6 +8,13 @@
 
 ## Advice
 
+### Adding Members
+The process for adding members is:
++ Explain the benefits and cost of membership
++ Direct them to the payment portal (z.umn.edu/acmsm)
++ Put their information in the membership spreadsheet
++ Update the membership spreadsheet to reflect their door access once they forward their receipt to acm@umn.edu
+
 ### Emailing
 
 **Add ACM as a recipient on your first email response to student inquiries**, so that other officers know that the student has been replied to. In the same vein, **reply in a timely manner!** Imagine that you're a student wanting to join ACM; you send in a prospective email about membership, but you don't get a reply for weeks! Wouldn't strike *me* as a club I wanted to join.
