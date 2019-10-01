@@ -2,7 +2,7 @@
 
 #### 2019-2020 Officers
 
-+ **[[President]]** [Helen Larson](mailto:lars5188@umn.edu)
++ **[[President]]** <br> [Helen Larson](mailto:lars5188@umn.edu)
 + **[[Vice President]]** <br> [Mike McPherson](mailto:mcphe160@umn.edu)
 + **[[Treasurer]]** <br> [Nathan Utecht](mailto:utech049@umn.edu)
 + **[[Secretary]]** <br> [Charlie Moonen](mailto:moone237@umn.edu)
